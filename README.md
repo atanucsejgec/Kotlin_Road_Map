@@ -1,9 +1,63 @@
+<p align="center">
+  <img src="docs/hero.svg" alt="Complete Kotlin and Jetpack Compose roadmap: a road of 14 steps in 9 phases over about 14 weeks. A pin walks from step 1, variables, to step 14, DataStore and WorkManager; each stop lights in its phase colour while a phone shows that step's example app and key concepts, ending on the Fitness Tracker capstone. Steps 1 to 5 carry a check: they are already built as their own repositories" width="100%">
+</p>
 
+<div align="center">
 
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Steps](https://img.shields.io/badge/Steps-14-F4B400?style=for-the-badge)](#-complete-roadmap-summary)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-# 🗺️ Complete Kotlin + Jetpack Compose Roadmap
+**🗺️ Complete Kotlin + Jetpack Compose Roadmap: 14 steps in 9 phases, from `val` and `var` to Room, Retrofit, Hilt and WorkManager — with a full example app at every step**
 
-## With Example Apps at Every Step
+<a href="#phase-1-kotlin-fundamentals"><img src="docs/get-started.svg" alt="Start the roadmap at Step 1" width="266"></a>
+
+[🚀 Start at Step 1](#phase-1-kotlin-fundamentals) • [📋 Summary](#-complete-roadmap-summary) • [🎓 Capstone](#-capstone-project-idea) • [💡 Suggest a Step](https://github.com/atanucsejgec/Kotlin_Road_Map/issues/new)
+
+</div>
+
+---
+
+## ✨ What's Inside
+
+### 🗓️ One step a week, one app a step
+
+<p align="center"><img src="docs/weeks.svg" alt="The roadmap as a 14-week plan, one bar per step in its phase colour, each with its example app; steps 1 to 5 are marked as already built in their own repositories" width="100%"></p>
+
+### 🎓 Build a Fitness Tracker with all of it
+
+<p align="center"><img src="docs/capstone.svg" alt="The Fitness Tracker capstone: each feature wired to the concepts it uses — navigation, DataStore, Room, Retrofit, Canvas, animations, WorkManager, state, Hilt and tests" width="100%"></p>
+
+### 📱 The example apps
+
+| Step | Topic | Example app | Built |
+|:---:|---|---|:---:|
+| 1 | Variables, types & control flow | 🎂 Age Calculator | ✅ [AgeCalculator](https://github.com/atanucsejgec/AgeCalculator) |
+| 2 | Functions & lambdas | 🧮 Tip Calculator | ✅ [Tip_Calculator](https://github.com/atanucsejgec/Tip_Calculator) |
+| 3 | Collections & data classes | 📊 Student Grade Tracker | ✅ [Student_Grade_Tracker](https://github.com/atanucsejgec/Student_Grade_Tracker) |
+| 4 | OOP: classes, inheritance, interfaces | 📐 Shape Calculator | ✅ [Shape_Calculator](https://github.com/atanucsejgec/Shape_Calculator) |
+| 5 | Coroutines & async | ⬇️ Multi-Task Downloader Simulator | ✅ [CoroutineDemo](https://github.com/atanucsejgec/CoroutineDemo) |
+| 6 | Compose fundamentals & layouts | 🏠 Personal Dashboard | ⏳ |
+| 7 | State management & MVVM | 🛒 Shopping List | ⏳ |
+| 8 | Jetpack Navigation | 🍲 Recipe Book | ⏳ |
+| 9 | Room database | 📝 Notes App | ⏳ |
+| 10 | Retrofit & Kotlin Serialization | 🔎 GitHub User Search | ⏳ |
+| 11 | Hilt dependency injection | 💉 Notes App, refactored | ⏳ |
+| 12 | Animations, gestures & custom components | ✨ Habit Tracker | ⏳ |
+| 13 | Testing | 🧪 Shopping List tests | ⏳ |
+| 14 | DataStore, WorkManager & final architecture | ⚙️ Settings & background tasks | ⏳ |
+
+---
+
+## 🚀 How to Use This Roadmap
+
+1. Go in order — each step uses what the one before it taught
+2. Read the step's **Concepts to Learn**
+3. Build its **📱 Example App** from the code here — then break it, fix it and change it
+4. Move on when the app works and you can explain every line
+5. Finish with the **🎓 Capstone**: one app that uses all 14 steps
 
 ---
 
@@ -3822,3 +3876,47 @@ PHASE 9: PRODUCTION (Weeks 13-14)
 ---
 
 > **Key Principle**: Each step builds on the previous one. Don't skip ahead — the example apps are designed so that each step teaches concepts you'll need in later steps. Build every app, break things, fix them, and modify them to make them your own.
+
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+**Atanu Biswas**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atanucsejgec)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atanu-biswas-58aa0b28b/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/atanubiswas7450/)
+
+</div>
+
+---
+
+## 👥 Contributors
+
+<div align="center">
+
+[![Contributors](https://contrib.rocks/image?repo=atanucsejgec/Kotlin_Road_Map)](https://github.com/atanucsejgec/Kotlin_Road_Map/graphs/contributors)
+
+</div>
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+⭐ If this roadmap helps you learn, please star the repository! ⭐
+
+[🚀 Start at Step 1](#phase-1-kotlin-fundamentals) • [💡 Suggest a Step](https://github.com/atanucsejgec/Kotlin_Road_Map/issues/new)
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,50:4285F4,100:3FB950&height=120&section=footer&animation=fadeIn" width="100%"/>
+</p>

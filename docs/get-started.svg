@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="64" viewBox="0 0 266 64" role="img" aria-label="Start the roadmap at Step 1">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#7f52ff"/><stop offset="1" stop-color="#e24462"/></linearGradient></defs>
+<style>.a{animation:d 1.8s ease-in-out infinite}@keyframes d{0%,100%{transform:translateX(-1.5px)}50%{transform:translateX(2px)}}@media (prefers-reduced-motion:reduce){.a{animation:none}}text{font-family:'Product Sans','Google Sans',Roboto,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}</style>
+<rect x="1" y="1" width="264" height="62" rx="9" fill="#000" stroke="#a6a6a6" stroke-width="1.2"/>
+<rect x="14" y="14" width="36" height="36" rx="8" fill="url(#g)"/>
+<path class="a" d="M24 23l9 9-9 9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="24" font-size="11.500" letter-spacing=".6">START AT STEP 1</text>
+<text x="63" y="47" font-size="23" font-weight="500" textLength="100" lengthAdjust="spacingAndGlyphs">Roadmap</text>
+<!-- a winding road with three stops -->
+<g transform="translate(192 12)" fill="none" stroke-linecap="round"><path d="M4 6h34a8 8 0 0 1 0 16H18a8 8 0 0 0 0 16h40" stroke="#30363d" stroke-width="7"/><circle cx="6" cy="6" r="4.5" fill="#7f52ff"/><circle cx="40" cy="14" r="4.5" fill="#4285f4"/><circle cx="56" cy="38" r="4.5" fill="#3fb950"/></g>
+</svg>
